@@ -1,9 +1,7 @@
-# Hi, I'm Naavya Vig
+# Naavya Vig
 
 **Software engineer and Computer Science student at UT Dallas (Collegium V Honors, May 2028).**
 I build full-stack and AI products and put them in front of real users.
-
-🔎 Looking for a **Summer 2027 software engineering internship**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/naavya-vig)
 [![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/naavya-vig)
